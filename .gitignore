@@ -1,0 +1,29 @@
+# Ignore uploads
+uploads/
+uploads/*
+
+# Ignore IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+.env
+
+# Ignore PHP errors
+error_log
+*.log
+
+# Ignore composer
+vendor/
+composer.lock
+
+# Ignore node modules
+node_modules/
+npm-debug.log
+
+# Ignore config local
+config/koneksi-local.php
